@@ -1,6 +1,6 @@
-## path: 5.6.-Lexicometry
+### path: 5.6.-Lexicometry
 
-# Statistiques textuelles (lexicométrie)
+## Statistiques textuelles (lexicométrie)
 
 QualCoder propose une fonctionnalité de **statistiques textuelles** fondée sur la **lexicométrie**, inspirée du logiciel et de la méthode [IRaMuTeQ](https://iramuteq.org/). Ces statistiques se fondent sur  la **fréquence des mots** et de leurs **co-occurrences**.
 
@@ -10,7 +10,7 @@ QualCoder reprend l'approche développée par IRaMuTeQ, notamment la [méthode d
 
 
 
-## Vocabulaire {#lexicometry-vocabulary}
+### Vocabulaire {#lexicometry-vocabulary}
 
 
 | Terme                 | Définition                                                                                                                                                                                            |
@@ -26,7 +26,7 @@ QualCoder reprend l'approche développée par IRaMuTeQ, notamment la [méthode d
 | UCI                   | Unité contextuelle initiale : segment d'environ 40 occurrences, découpé aux frontières de la ponctuation forte                                                                                        |
 
 
-## Les grandes familles de méthodes, et où les trouver {#lexicometry-methods}
+### Les grandes familles de méthodes, et où les trouver {#lexicometry-methods}
 
 
 | Famille de méthodes                      | Onglet                                     | Question répondue                                 |
@@ -38,7 +38,7 @@ QualCoder reprend l'approche développée par IRaMuTeQ, notamment la [méthode d
 | Modélisation thématique (topic modeling) | **Thèmes**                                 | Quels thèmes structurent le corpus ?              |
 
 
-## Onglet Corpus : je choisis ce qui est analysé {#lexicometry-corpus}
+### Onglet Corpus : je choisis ce qui est analysé {#lexicometry-corpus}
 
 Le corpus est construit à partir de la sélection courante, affichée dans la barre d'état (« Fichiers : … | Cas : … | Codes : … » ; sans filtre de code, l'état affiche « tous (documents entiers) ») :
 
@@ -59,7 +59,7 @@ Le bouton **Export IRaMuTeQ** enregistre le corpus au format texte d'IRaMuTeQ (`
 
 
 
-## Onglet Statistiques : je décris le corpus et je compare des groupes {#lexicometry-statistics}
+### Onglet Statistiques : je décris le corpus et je compare des groupes {#lexicometry-statistics}
 
 Un seul bouton **Calculer** produit un rapport unique :
 
@@ -72,17 +72,17 @@ Exports : rapport complet en **CSV, HTML ou ODT** ; spécificités seules en **C
 
 
 
-## Onglet Graphiques : je visualise les associations {#lexicometry-graphs}
+### Onglet Graphiques : je visualise les associations {#lexicometry-graphs}
 
 L'onglet est divisé en deux panneaux, avec des paramètres en partie partagés : **Formes actives minimales** (1 par défaut), mesure d'**association** (indice de Jaccard ou chi2), **seuil de détection** (Edge threshold, 0,2 par défaut), case **Communautés**, et liste **halo**.
 
-### Graphique des similarités
+#### Graphique des similarités
 
 Chaque **nœud** est une forme active (taille proportionnelle à sa fréquence) ; deux formes sont **reliées** quand elles co-occurrent dans un même segment (épaisseur du lien proportionnelle à la force d'association). La force d'association est soit l'indice de Jaccard, soit le coefficient phi² (chi2 du tableau de présence/absence divisé par le nombre de segments) ; les liens sous le seuil ne sont pas tracés. 
 
 La case **Communautés** applique l'algorithme de Louvain et colore les nœuds par communauté ; la liste des communautés et des 20 liens les plus forts s'affiche sous le graphique. La liste **halo** dessine un halo rouge autour d'une forme et de ses voisines directes.
 
-### Analyse factorielle des correspondances (AFC)
+#### Analyse factorielle des correspondances (AFC)
 
 L'AFC projette sur les axes 1 × 2 le tableau **formes actives × colonnes**. Les colonnes sont soit les **catégories de la variable de partition** (formes en bleu, catégories en rouge, taille proportionnelle à la fréquence), soit les **segments** eux-mêmes avec l'option « Segments ». Le tableau des **valeurs propres** (pourcentage d'inertie et cumul) permet de juger la part d'information restituée par chaque axe.
 
@@ -90,7 +90,7 @@ Chaque graphique est intégré à la fenêtre, peut être ouvert dans une **fen�
 
 
 
-## Onglet Classement Reinert : je fais émerger des thèmes {#lexicometry-reinert}
+### Onglet Classement Reinert : je fais émerger des thèmes {#lexicometry-reinert}
 
 La **classification hiérarchique descendante (CHD)** de Reinert se déroule en deux temps : découpage du corpus en **unités contextuelles initiales** (UCI) d'environ 40 occurrences, bornées par la ponctuation forte (les phrases plus longues sont coupées au plus près de la taille cible) ; puis partition en classes par dichotomies successives qui **maximisent le chi2** entre classes. La classification s'arrête quand une classe contient moins de deux fois la taille minimale, ou quand le nombre maximal de classes est atteint.
 
@@ -106,7 +106,7 @@ Export : **CSV** (classes, profils complets, UCI représentatives).
 
 
 
-## Onglet Thèmes : BERT trouve les thèmes {#lexicometry-topics}
+### Onglet Thèmes : BERT trouve les thèmes {#lexicometry-topics}
 
 La modélisation thématique de type **BERTopic** combine trois étapes : des **plongements (embeddings) BERT** contextuels, où le modèle lit le contexte avant/après de chaque mot ; un **clustering** des documents (HDBSCAN s'il est installé, sinon k-means) ; et l'extraction des **principaux mots** de chaque thème par **c-TF-IDF**.
 
@@ -118,7 +118,7 @@ Résultats : tableau des thèmes (taille, mots caractéristiques avec leur score
 
 
 
-## Ordre de travail conseillé {#lexicometry-workflow}
+### Ordre de travail conseillé {#lexicometry-workflow}
 
 1. **Corpus** : choisir la granularité (codes ou documents entiers) et la langue, vérifier l'aperçu et les totaux.
 2. **Statistiques** : Calculer, d'abord le résumé descendant, puis les spécificités avec une variable de partition.
@@ -126,7 +126,7 @@ Résultats : tableau des thèmes (taille, mots caractéristiques avec leur score
 4. **Classement Reinert** : CHD, explorer les profils de classes avec le dendrogramme et l'AFC.
 5. **Thèmes** : si le corpus est assez grand, pour des thèmes sémantiques au-delà du simple vocabulaire.
 
-## Exports récapitulatifs {#lexicometry-exports}
+### Exports récapitulatifs {#lexicometry-exports}
 
 - Corpus : **IRaMuTeQ `.txt`**
 - Rapport Statistiques : **CSV / HTML / ODT** ; spécificités : **CSV / HTML**
@@ -135,9 +135,9 @@ Résultats : tableau des thèmes (taille, mots caractéristiques avec leur score
 
 
 ---------------
-## path: 5.6.-Lexicometry
+### path: 5.6.-Lexicometry
 
-# Text statistics (lexicometry)
+## Text statistics (lexicometry)
 
 QualCoder provides a **text statistics** feature based on **lexicometry**, inspired by the [IRaMuTeQ](https://iramuteq.org/) software and method. These statistics rely on the **frequency of words** and their **co-occurrences**.
 
@@ -145,7 +145,7 @@ QualCoder follows the approach developed by IRaMuTeQ, in particular [Max Reinert
 
 **Access**: menu **Analysis → Text statistics**. The window, titled "Lexicometry (text statistics)", opens in the **Reports** tab and contains **5 tabs**: **Corpus, Statistics, Graphs, Reinert classification, Topics**. Each tab shows a short reminder of its parameters.
 
-## Vocabulary {#lexicometry-vocabulary}
+### Vocabulary {#lexicometry-vocabulary}
 
 
 | Term               | Definition                                                                                                                                                                            |
@@ -161,7 +161,7 @@ QualCoder follows the approach developed by IRaMuTeQ, in particular [Max Reinert
 | ICU                | Initial context unit: a segment of about 40 occurrences, cut at strong punctuation boundaries                                                                                         |
 
 
-## The main families of methods, and where to find them {#lexicometry-methods}
+### The main families of methods, and where to find them {#lexicometry-methods}
 
 
 | Family of methods               | QualCoder tab                 | Question answered                          |
@@ -173,7 +173,7 @@ QualCoder follows the approach developed by IRaMuTeQ, in particular [Max Reinert
 | Topic modeling                  | **Topics**                    | Which topics structure the corpus?         |
 
 
-## Corpus tab: I choose what is analysed {#lexicometry-corpus}
+### Corpus tab: I choose what is analysed {#lexicometry-corpus}
 
 The corpus is built from the current selection, shown in the status bar ("Files: … | Cases: … | Codes: …"; with no code filter, the status reads "all (whole documents)"):
 
@@ -192,7 +192,7 @@ The **Build corpus** button builds the corpus and shows a preview of the segment
 
 The **Export IRaMuTeQ** button saves the corpus in the IRaMuTeQ text format (`.txt`): each segment is preceded by a `****` line and its starred variables `*code_<modality>`, `*case_<modality>`, `*doc_<modality>`, plus one `*<attribute>_<modality>` line per file or case attribute. The file can be analysed directly in IRaMuTeQ.
 
-## Statistics tab: I describe the corpus and compare groups {#lexicometry-statistics}
+### Statistics tab: I describe the corpus and compare groups {#lexicometry-statistics}
 
 A single **Calculate** button produces a single report:
 
@@ -203,23 +203,23 @@ Parameters: **Minimum active forms** (default 1), **partition variable** (defaul
 
 Exports: full report as **CSV, HTML or ODT**; specificities alone as **CSV or HTML**. The buttons show only an icon: the label is in the tooltip.
 
-## Graphs tab: I visualise the associations {#lexicometry-graphs}
+### Graphs tab: I visualise the associations {#lexicometry-graphs}
 
 The tab is split into two panels, with partly shared parameters: **Minimum active forms** (default 1), **association** measure (Jaccard index or chi-square), **Edge threshold** (default 0.2), a **Communities** checkbox, and a **halo** list.
 
-### Similarity graph
+#### Similarity graph
 
 Each **node** is an active form (size proportional to its frequency); two forms are **linked** when they co-occur within the same segment (edge width proportional to the association strength). The association strength is either the Jaccard index or the phi-squared coefficient (the chi-square of the presence/absence table divided by the number of segments); links below the threshold are not drawn.
 
 The **Communities** checkbox applies the Louvain algorithm and colours the nodes by community; the list of communities and of the 20 strongest links is shown below the graph. The **halo** list draws a red halo around a form and its direct neighbours.
 
-### Correspondence analysis (CA)
+#### Correspondence analysis (CA)
 
 The CA projects the **active forms × columns** table onto axes 1 × 2. The columns are either the **categories of the partition variable** (forms in blue, categories in red, size proportional to frequency) or the **segments** themselves with the "Segments" option. The **eigenvalues** table (inertia percentage and cumulative) helps judge how much information each axis carries.
 
 Each chart is embedded in the window, can be opened in a **separate (non-blocking) window** with PNG export, and exported as **PNG**; the CA also exports its **coordinates as CSV**.
 
-## Reinert classification tab: I let themes emerge {#lexicometry-reinert}
+### Reinert classification tab: I let themes emerge {#lexicometry-reinert}
 
 Reinert's **descending hierarchical classification (CHD)** works in two steps: the corpus is cut into **initial context units** (ICU) of about 40 occurrences, bounded by strong punctuation (longer sentences are cut as close as possible to the target size); then classes are formed by successive binary splits that **maximise the chi-square** between classes. The classification stops when a class contains fewer than twice the minimum class size, or when the maximum number of classes is reached.
 
@@ -233,7 +233,7 @@ Results:
 
 Export: **CSV** (classes, full profiles, representative ICUs).
 
-## Topics tab: BERT finds the topics {#lexicometry-topics}
+### Topics tab: BERT finds the topics {#lexicometry-topics}
 
 BERTopic-style topic modelling combines three steps: contextual **BERT embeddings**, where the model reads the context before and after each word; a **clustering** of the documents (HDBSCAN if installed, otherwise k-means); and the extraction of each topic's **top words** by **c-TF-IDF**.
 
@@ -243,7 +243,7 @@ Parameters: **embedding model** (paraphrase-multilingual-MiniLM-L12-v2 by defaul
 
 Results: a table of topics (size, characteristic words with their c-TF-IDF score, representative segment), **noise documents** rejected by the clustering, a **topic sizes** bar chart and the **topic distribution per modality** of the partition variable. Export: **CSV**.
 
-## Suggested order of work {#lexicometry-workflow}
+### Suggested order of work {#lexicometry-workflow}
 
 1. **Corpus**: choose the granularity (codes or whole documents) and the language, check the preview and the totals.
 2. **Statistics**: Calculate, first the descending summary, then the specificities with a partition variable.
@@ -251,7 +251,7 @@ Results: a table of topics (size, characteristic words with their c-TF-IDF score
 4. **Reinert classification**: CHD, explore the class profiles with the dendrogram and the CA.
 5. **Topics**: if the corpus is large enough, for semantic topics beyond mere vocabulary.
 
-## Exports summary {#lexicometry-exports}
+### Exports summary {#lexicometry-exports}
 
 - Corpus: **IRaMuTeQ `.txt`**
 - Statistics report: **CSV / HTML / ODT**; specificities: **CSV / HTML**
