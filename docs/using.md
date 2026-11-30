@@ -2,6 +2,8 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+558 **Alfabetización Digital Crítica y Cultura de Paz: Reconfiguración de la Praxis Docente - Una Revisión Sistemática de la Literatura.** Cristian Alejandro Cardona-Montoya, Daniel David Hernández Babativa. Thesis 2026 Universidad Santo Tomás. <https://repository.usta.edu.co/server/api/core/bitstreams/b11fa6e3-45b7-4664-80cf-94c212f9a362/content>
+
 557 **Assessing Soil Health on Farms: A Review of Relevant Indicators and Practical Measurement Methods.** Beydoun, Hala Thesis Chapter 2026 Swiss Federal Institute of Technology Zurich. <https://doi.org/https://doi.org/10.3929/ethz-c-000802102>
 
 556 **Citoyenneté hydrique et sobriété domestique au Maroc : perceptions citoyennes face au stress hydrique dans la région Marrakech-Safi. (Water Citizenship and Domestic Water Sobriety in Morocco: -Safi Region M)** Mohamed Amine YOUB, Hicham EL BAYED. JournaL d'Economie, de Management, d'Environment et de Droit, vol 9 Numbero 3 (2026).
