@@ -1,5 +1,11 @@
 # Videos on QualCoder
 
+## QualCoder 4.0
+
+[QualCoder 4.0 part 1 - Research Bay](https://www.youtube.com/watch?v=VMDn7tyA9Jo)
+
+[QualCoder 4.0 part 2 - Research Bay](https://www.youtube.com/watch?v=39v-ndEHRaM)
+
 ## QualCoder 3.7
 
 [QualCoder 3.7 part 1 - Colin Curtain](https://www.youtube.com/watch?v=TCLCT893JcM)
