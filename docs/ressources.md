@@ -1,6 +1,12 @@
 # Resources
 ## Resources in English
 
+### QualCoder 4.0
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VMDn7tyA9Jo?si=d-ExlhrWnhY62R0K" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/39v-ndEHRaM?si=s2vFzQhCduxcfNhy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### QualCoder 3.8
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/dF-7kxr_G9c?si=VVRj6UYCRpcxK2bu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
