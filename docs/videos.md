@@ -28,17 +28,6 @@
 
 [Qualitativ Forschen - AI-based horizontal coding](https://www.youtube.com/watch?v=FrQyTOTJhCc)
 
-## QualCoder 3.5
-
-[Tutorial, by the Colin Curtain](https://www.youtube.com/watch?v=wj5fY4F5Jxo)
-
-[QualCoder - Clase 09 de Julio - 2024, looks at coding videos](https://www.youtube.com/watch?v=Fcqq9XaGUzY)
-
-[Qualcoder: Una alternativa de software libre para el análisis de datos cualitativos
-](https://www.youtube.com/watch?v=poHvFEESLkE&lc=UgyBFtatW45e40l0mlp4AaABAg.ADmPflL6fonADo09YrSf3U)
-
-[Qualcoder - Data Hub Tool Talk - University of Idaho](https://www.youtube.com/watch?v=119k-jNOl8I)
-
 ## Older tutorials
 
 Older tutorials can be found on YouTube.
