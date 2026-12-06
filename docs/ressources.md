@@ -42,7 +42,7 @@ Thanks to Justin for making this video.
 
 [More analyses Practica 7 - Raul Villaseca](https://www.youtube.com/watch?v=jWw2yimNafg)
 
-[Installation and AI model - Raul Villaseca](https://www.youtube.com/watch?v=8_sI8BASEvg)
+[Installation and install AI model - Raul Villaseca](https://www.youtube.com/watch?v=8_sI8BASEvg)
 
 ### QualCoder 3.8.2 PDF
 
@@ -104,9 +104,6 @@ There is a discussion of QualCoder in Persian here: در اینجا بحث QualC
  https://yabesh.ir/4444873/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%DA%A9%D9%88%D8%A7%D9%84-%DA%A9%D8%AF%D8%B1qualcoder
 
 ## Resources in German
-
-
-Hello everyone,
 
 Dr Droege has made a through presentation of the use of artificial intelligence features in QualCoder 3.6. This is available on YouTube and is in German.
 
