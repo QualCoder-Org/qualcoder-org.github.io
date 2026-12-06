@@ -16,12 +16,6 @@ Videos and other resources in various languages.
 
 This also applies to QualCoder 3.8.2 the latest and recommended version in the 3.8 series.
 
-### Comparison with other software
-
-[Comparison with other software - YouTube](https://www.youtube.com/embed/Cqwu3mjJJHg)
-
-[Software CAQDAS y su Integración con Inteligencia Artificial](https://softcualitativo.com/2025/02/28/cuadro-comparativo-de-caqdas-implementacion-de-ia-modelos-utilizados-y-funciones-inteligentes/)
-
 ## Ressources en français
 
 Pour les francophones, un blog sur l’utilisation de Qualcoder 3.5, (For French speakers a blog about using Qualcoder). https://libres.hypotheses.org/341
@@ -89,6 +83,12 @@ https://www.thriver.one/free-qualitative-coding
 
 ## Resources in Farsi
 There is a discussion of QualCoder in Persian here (2025 - 1403 Persian Calendar): در اینجا بحث QualCoder به زبان فارسی وجود دارد:
+
+# Comparison with other software
+
+[Comparison with other software - YouTube](https://www.youtube.com/embed/Cqwu3mjJJHg)
+
+[Software CAQDAS y su Integración con Inteligencia Artificial](https://softcualitativo.com/2025/02/28/cuadro-comparativo-de-caqdas-implementacion-de-ia-modelos-utilizados-y-funciones-inteligentes/)
 
  https://yabesh.ir/4444873/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%DA%A9%D9%88%D8%A7%D9%84-%DA%A9%D8%AF%D8%B1qualcoder
 
