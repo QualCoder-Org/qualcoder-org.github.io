@@ -64,17 +64,22 @@ You need to extract the data in QualCoder and export to a csv file. The data sou
 
 <iframe width="500" height="281" src="https://www.youtube.com/embed/Jh7f6-Vb7_Q" title="Tutorial del paquete iranges para obtener una matriz de coincidencias" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-## Risorse in italiano
-Agnese Vardanega of the Facoltà di Scienze Politiche, Università degli Studi di Teramo has written an introductory article, in Italian, on installation and use of QualCoder.
+## Resources in German
 
-[2025 - QualCoder per l'analisi qualitativa dei dati](https://www.agnesevardanega.eu/2022/01/03/qualcoder-caqdas-open-source-python/)
+Dr Droege has made a through presentation of the use of artificial intelligence features in QualCoder 3.6, 2025. This is available on YouTube and is in German.
+ Dieses Video gibt eine praktische Einführung entlang verschiedener Stationen des Analyseprozesses.
+
+[Webinar: KI-unterstütze Datenanalyse in QualCoder 3 .6](https://www.youtube.com/watch?v=JF64vbngedA)
 
 ## Resources in Swedish
 The librarian at the Uppasala University Library in Sweden has posted some videos showing how to use QualCoder in the Swedish language.
 
 https://libguides.ub.uu.se/databearbetning/kvalitativ/analys
 
-Thank you to Malin.
+## Risorse in italiano
+Agnese Vardanega of the Facoltà di Scienze Politiche, Università degli Studi di Teramo has written an introductory article, in Italian, on installation and use of QualCoder.
+
+[2025 - QualCoder per l'analisi qualitativa dei dati](https://www.agnesevardanega.eu/2022/01/03/qualcoder-caqdas-open-source-python/)
 
 ## Resources in Japanese
 
@@ -87,11 +92,4 @@ There is a discussion of QualCoder in Persian here (2025 - 1403 Persian Calendar
 
  https://yabesh.ir/4444873/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%DA%A9%D9%88%D8%A7%D9%84-%DA%A9%D8%AF%D8%B1qualcoder
 
-## Resources in German
-
-Dr Droege has made a through presentation of the use of artificial intelligence features in QualCoder 3.6, 2025. This is available on YouTube and is in German.
-
-Dieses Video gibt eine praktische Einführung entlang verschiedener Stationen des Analyseprozesses.
-
-[Webinar: KI-unterstütze Datenanalyse in QualCoder 3 .6](https://www.youtube.com/watch?v=JF64vbngedA)
 
