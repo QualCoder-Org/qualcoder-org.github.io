@@ -64,8 +64,6 @@ You need to extract the data in QualCoder and export to a csv file. The data sou
 
 <iframe width="500" height="281" src="https://www.youtube.com/embed/Jh7f6-Vb7_Q" title="Tutorial del paquete iranges para obtener una matriz de coincidencias" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-<iframe width="500" height="281" src="https://www.youtube.com/embed/XxZR_wySa3I" title="Codificación de datos cualitativos con software gratuito" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ## Risorse in italiano
 Agnese Vardanega of the Facoltà di Scienze Politiche, Università degli Studi di Teramo has written an introductory article, in Italian, on installation and use of QualCoder.
 
