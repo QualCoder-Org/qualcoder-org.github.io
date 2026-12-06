@@ -74,9 +74,6 @@ You need to extract the data in QualCoder and export to a csv file. The data sou
 
 <iframe width="500" height="281" src="https://www.youtube.com/embed/XxZR_wySa3I" title="Codificación de datos cualitativos con software gratuito" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Adding the Gemini AI engine to QualCoder. This youtube from Lorenzo is spoken in Spanish. It has texts in multiple languages. Short and fairly easy to follow.
-<iframe width="500" height="281" src="https://www.youtube.com/embed/lYFagjWAaXM" title="QualCoder (3.6): incorporación del motor de IA Gemini (-Windows-)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ## Recursos em português
 <iframe width="500" height="281" src="https://www.youtube.com/embed/QrMKY3uVJfU" title="Introdução ao QualCoder" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
