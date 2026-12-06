@@ -20,11 +20,7 @@ This also applies to QualCoder 3.8.2 the latest and recommended version in the 3
 
 [Comparison with other software - YouTube](https://www.youtube.com/embed/Cqwu3mjJJHg)
 
-Thank you to SoftCualitativo who have put together some tables describing similarities and differences between QualCoder, Atlas.ti and MaxQDA.
-
-> [Software CAQDAS y su Integración con Inteligencia Artificial](https://softcualitativo.com/2025/02/28/cuadro-comparativo-de-caqdas-implementacion-de-ia-modelos-utilizados-y-funciones-inteligentes/)
-
-Article about AI and qualitative research published May 2025 at the University of Surrey, by Dr Kai Droege. [Why AI has a "proving the obvious" problem, and what we can do about it | Computer-Assisted Qualitative Data Analysis](https://blogs.surrey.ac.uk/caqdas/2025/05/27/why-ai-has-a-proving-the-obvious-problem-and-what-we-can-do-about-it/)
+[Software CAQDAS y su Integración con Inteligencia Artificial](https://softcualitativo.com/2025/02/28/cuadro-comparativo-de-caqdas-implementacion-de-ia-modelos-utilizados-y-funciones-inteligentes/)
 
 ## Ressources en français
 
@@ -74,13 +70,10 @@ You need to extract the data in QualCoder and export to a csv file. The data sou
 
 <iframe width="500" height="281" src="https://www.youtube.com/embed/XxZR_wySa3I" title="Codificación de datos cualitativos con software gratuito" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-## Recursos em português
-<iframe width="500" height="281" src="https://www.youtube.com/embed/QrMKY3uVJfU" title="Introdução ao QualCoder" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ## Risorse in italiano
-Agnese Vardanega of the Facoltà di Scienze Politiche, Università degli Studi di Teramo has written an introductory article, in Italian, on installation and use of QualCoder (3rd Jan 2022).
+Agnese Vardanega of the Facoltà di Scienze Politiche, Università degli Studi di Teramo has written an introductory article, in Italian, on installation and use of QualCoder.
 
-> [QualCoder per l'analisi qualitativa dei dati](https://www.agnesevardanega.eu/2022/01/03/qualcoder-caqdas-open-source-python/)
+[2025 - QualCoder per l'analisi qualitativa dei dati](https://www.agnesevardanega.eu/2022/01/03/qualcoder-caqdas-open-source-python/)
 
 ## Resources in Swedish
 The librarian at the Uppasala University Library in Sweden has posted some videos showing how to use QualCoder in the Swedish language.
@@ -91,24 +84,20 @@ Thank you to Malin.
 
 ## Resources in Japanese
 
-Shin Kyogoku, Ph.D. Professor at Kibi International University has written a comparison between QualCoder and Taguette.
+Shin Kyogoku, Ph.D. Professor at Kibi International University has written a comparison between QualCoder and Taguette, 2021.
 
 https://www.thriver.one/free-qualitative-coding
 
 ## Resources in Farsi
-There is a discussion of QualCoder in Persian here: در اینجا بحث QualCoder به زبان فارسی وجود دارد:
+There is a discussion of QualCoder in Persian here (2025 - 1403 Persian Calendar): در اینجا بحث QualCoder به زبان فارسی وجود دارد:
 
  https://yabesh.ir/4444873/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%DA%A9%D9%88%D8%A7%D9%84-%DA%A9%D8%AF%D8%B1qualcoder
 
 ## Resources in German
 
-Dr Droege has made a through presentation of the use of artificial intelligence features in QualCoder 3.6. This is available on YouTube and is in German.
+Dr Droege has made a through presentation of the use of artificial intelligence features in QualCoder 3.6, 2025. This is available on YouTube and is in German.
 
 Dieses Video gibt eine praktische Einführung entlang verschiedener Stationen des Analyseprozesses.
 
 [Webinar: KI-unterstütze Datenanalyse in QualCoder 3 .6](https://www.youtube.com/watch?v=JF64vbngedA)
 
-## Resources in Malayalam
-Dr Chinchu has provided a video on using QualCoder with AI in Malayalam.
-
-<iframe width="500" height="281" src="https://www.youtube.com/embed/sRHYGyHVcnE" title="Qualitative Data Analysis ചെയ്യാൻ QualCoder Free Software - Malayalam Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
