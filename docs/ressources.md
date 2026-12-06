@@ -56,10 +56,6 @@ Instalação do QualCoder 3.8 (Win): criar projeto, configurar usuário, idioma,
 
 https://www.youtube.com/watch?v=OvR0IZTcxgY
 
-Thank you to Alfonso Robles for creating this post in Spanish for Qualcoder 3.0.
-
-<iframe width="500" height="281" src="https://www.youtube.com/embed/edFRlug1bQg" title="Instalación de Qualcoder 3 en Windows y crear proyecto." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 <iframe width="500" height="281" src="https://www.youtube.com/embed/K2zzA8l0mAk" title="Conociendo Qualcoder (Software de análisis cualitativo): codificación, categorización y reporte" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Alfonso Robles has made a YouTube video (in Spanish) to create a coding match matrix and GEPHI Network Visualisation using data from QualCoder and the R statistics package.
