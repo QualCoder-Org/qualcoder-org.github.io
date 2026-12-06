@@ -52,12 +52,6 @@ https://www.youtube.com/watch?v=OvR0IZTcxgY
 
 <iframe width="500" height="281" src="https://www.youtube.com/embed/K2zzA8l0mAk" title="Conociendo Qualcoder (Software de análisis cualitativo): codificación, categorización y reporte" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Alfonso Robles has made a YouTube video (in Spanish) to create a coding match matrix and GEPHI Network Visualisation using data from QualCoder and the R statistics package.
-
-You need to extract the data in QualCoder and export to a csv file. The data source is from the menu Reports > Database queries. Then in the list on the side: Default Queries > GET CODING TABLE
-
-<iframe width="500" height="281" src="https://www.youtube.com/embed/Jh7f6-Vb7_Q" title="Tutorial del paquete iranges para obtener una matriz de coincidencias" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ## Resources in German
 
 Dr Droege has made a through presentation of the use of artificial intelligence features in QualCoder 3.6, 2025. This is available on YouTube and is in German.
