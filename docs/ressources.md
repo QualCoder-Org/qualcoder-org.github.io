@@ -36,12 +36,6 @@ Thank you to SoftCualitativo who have put together some tables describing simila
 
 > [Software CAQDAS y su Integración con Inteligencia Artificial](https://softcualitativo.com/2025/02/28/cuadro-comparativo-de-caqdas-implementacion-de-ia-modelos-utilizados-y-funciones-inteligentes/)
 
-One of the considerations in adopting and open-source free program is usability and whether it has the same essential features as popular commercial tools.
-
-Workshop May 2025:
-
-<iframe width="500" height="375" src="https://www.youtube.com/embed/Cqwu3mjJJHg" title="How does QualCoder compare with NVivo, ATLAS.ti, MAXQDA?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 Article about AI and qualitative research published May 2025 at the University of Surrey, by Dr Kai Droege. [Why AI has a "proving the obvious" problem, and what we can do about it | Computer-Assisted Qualitative Data Analysis](https://blogs.surrey.ac.uk/caqdas/2025/05/27/why-ai-has-a-proving-the-obvious-problem-and-what-we-can-do-about-it/)
 
 ## Ressources en français
