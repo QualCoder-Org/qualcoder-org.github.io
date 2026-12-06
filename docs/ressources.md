@@ -1,4 +1,7 @@
 # Resources
+
+Videos and other resources in various languages.
+
 ## Resources in English
 
 ### QualCoder 4.0
@@ -25,26 +28,9 @@ Dr USP an Associate Professor in Journalism and Mass Communication based in Kolk
 
 <iframe width="500" height="281" src="https://www.youtube.com/embed/4LqnG22NwXY" title="Master Qualitative Data Analysis  with QualCoder: The Best Free QDA Tool" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-### QualCoder 3.6
-Thanks very much to Van Tran, Temple University Librarian for making installation videos for macOS and for showing how the Windows 11 installer and uninstaller works.
-
-<https://guides.temple.edu/qda/qualcoder#s-lg-box-wrapper-36509247>
-
-Sepp Meyer has developed Docker code to have an alternative way to run QualCoder through a webbrowser.
-
-I have not tried out out, and am interested to see comments on its use, but it might be a way especially for the various Linux distributions to run QualCoder.
-
-https://github.com/sepp-meyer/qualcoder-docker
-
-<iframe width="500" height="375" src="https://www.youtube.com/embed/Cqwu3mjJJHg" title="How does QualCoder compare with NVivo, ATLAS.ti, MAXQDA?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ### Comparison with other software
 
-Jess Hagman Social Sciences Research Librarian of the University of Illinois has written a comparative article of free QDA software including QualCoder for the Anthropology and Sociology Section for the Association of College Research Libraries. ANSS Currents, Vol 36, No 2, Fall 2021.
-
-The PDF is located here: https://acrl.ala.org/anss/
-
-It’s nice to see QualCoder listed as a good free alternative to Nvivo. [How to Download Nvivo for Students (Windows/Mac)](https://studentversions.com/nvivo/)
+<iframe width="500" height="375" src="https://www.youtube.com/embed/Cqwu3mjJJHg" title="How does QualCoder compare with NVivo, ATLAS.ti, MAXQDA?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Thank you to SoftCualitativo who have put together some tables describing similarities and differences between QualCoder, Atlas.ti and MaxQDA.
 
@@ -52,9 +38,7 @@ Thank you to SoftCualitativo who have put together some tables describing simila
 
 One of the considerations in adopting and open-source free program is usability and whether it has the same essential features as popular commercial tools.
 
-This workshop will look at QualCoder and compare it with these commercial programs on ten dimensions (1) installation and customization; (2) supported files/data types; (3)  workspace, project, file and data management; (4) cases and files classification; (5) memos, annotations and journals; (6) coding (manual, auto and AI assisted); (7) visualization; (8) analysis, querying and reporting; (9) collaboration; and (10) converting to/from other qualitative data analysis tools.
-
-The Workshop was conducted 12th May by Van Tran Temple University Librarian. The YouTube video is below:
+Workshop May 2026 by Van Tran Temple University Librarian:
 
 <iframe width="500" height="375" src="https://www.youtube.com/embed/Cqwu3mjJJHg" title="How does QualCoder compare with NVivo, ATLAS.ti, MAXQDA?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -75,7 +59,11 @@ Thanks to Justin for making this video.
 
 ## Recursos en español
 
-## QualCoder 3.8.2 PDF
+### QualCoder 4.0
+
+[Installation and AI model - Raul Villaseca](https://www.youtube.com/watch?v=8_sI8BASEvg)
+
+### QualCoder 3.8.2 PDF
 
 Thank you to Marcelo López, National University of Jujuy, and his team for producing this written resource.
 
@@ -107,15 +95,6 @@ You need to extract the data in QualCoder and export to a csv file. The data sou
 
 Adding the Gemini AI engine to QualCoder. This youtube from Lorenzo is spoken in Spanish. It has texts in multiple languages. Short and fairly easy to follow.
 <iframe width="500" height="281" src="https://www.youtube.com/embed/lYFagjWAaXM" title="QualCoder (3.6): incorporación del motor de IA Gemini (-Windows-)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-
-A new video post on the installation of Qualcoder 3.7 from the exe file in Spanish:
-
-<iframe width="500" height="281" src="https://www.youtube.com/embed/Te5f4fMGVws" title="Instalación de QualCoder 3.7 (alternativa open source a NVIVO y ATLAS.ti)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-QualCoder: Creación de proyecto, carga de archivos de texto, creación de códigos y creación de citas
-Another video post in Spanish, showing text coding.
-<iframe width="500" height="281" src="https://www.youtube.com/embed/UQGdRdZci-Y" title="QualCoder: Creación de proyecto, carga de archivos de texto, creación de códigos y creación de citas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Recursos em português
 <iframe width="500" height="281" src="https://www.youtube.com/embed/QrMKY3uVJfU" title="Introdução ao QualCoder" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
