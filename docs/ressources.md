@@ -40,6 +40,8 @@ Thanks to Justin for making this video.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/fcaOoPz8UVE?si=7IaFrfYFuYB9wzEG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+[More analyses Practica 7 - Raul Villaseca](https://www.youtube.com/watch?v=jWw2yimNafg)
+
 [Installation and AI model - Raul Villaseca](https://www.youtube.com/watch?v=8_sI8BASEvg)
 
 ### QualCoder 3.8.2 PDF
