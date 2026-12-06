@@ -18,7 +18,7 @@ This also applies to QualCoder 3.8.2 the latest and recommended version in the 3
 
 ### Comparison with other software
 
-<iframe width="500" height="375" src="https://www.youtube.com/embed/Cqwu3mjJJHg" title="How does QualCoder compare with NVivo, ATLAS.ti, MAXQDA?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[Comparison with other software - YouTube](https://www.youtube.com/embed/Cqwu3mjJJHg)
 
 Thank you to SoftCualitativo who have put together some tables describing similarities and differences between QualCoder, Atlas.ti and MaxQDA.
 
