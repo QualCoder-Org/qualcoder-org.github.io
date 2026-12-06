@@ -16,18 +16,6 @@ Videos and other resources in various languages.
 
 This also applies to QualCoder 3.8.2 the latest and recommended version in the 3.8 series.
 
-### QualCoder 3.7
-
-<iframe width="500" height="281" src="https://www.youtube.com/embed/TCLCT893JcM" title="QualCoder 3.7 part 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-I added another video using QualCoder 3.7. In this video I do some coding with the artificial intelligence enabled. I also show some hidden menu options in Code Text (and this uncovered an error I have to fix later also). I also look at the Code Relations report.
-
-<iframe width="500" height="281" src="https://www.youtube.com/embed/-HMtwHE4G5g" title="QualCoder 3.7 part 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-Dr USP an Associate Professor in Journalism and Mass Communication based in Kolkata has prepared this video using the 3.7 version of QualCoder. Thank you Dr.
-
-<iframe width="500" height="281" src="https://www.youtube.com/embed/4LqnG22NwXY" title="Master Qualitative Data Analysis  with QualCoder: The Best Free QDA Tool" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ### Comparison with other software
 
 <iframe width="500" height="375" src="https://www.youtube.com/embed/Cqwu3mjJJHg" title="How does QualCoder compare with NVivo, ATLAS.ti, MAXQDA?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -49,6 +37,8 @@ Thanks to Justin for making this video.
 ## Recursos en español
 
 ### QualCoder 4.0
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/fcaOoPz8UVE?si=7IaFrfYFuYB9wzEG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 [Installation and AI model - Raul Villaseca](https://www.youtube.com/watch?v=8_sI8BASEvg)
 
