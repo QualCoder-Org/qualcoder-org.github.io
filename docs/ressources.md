@@ -38,16 +38,11 @@ Thank you to SoftCualitativo who have put together some tables describing simila
 
 One of the considerations in adopting and open-source free program is usability and whether it has the same essential features as popular commercial tools.
 
-Workshop May 2026 by Van Tran Temple University Librarian:
+Workshop May 2025:
 
 <iframe width="500" height="375" src="https://www.youtube.com/embed/Cqwu3mjJJHg" title="How does QualCoder compare with NVivo, ATLAS.ti, MAXQDA?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-
 Article about AI and qualitative research published May 2025 at the University of Surrey, by Dr Kai Droege. [Why AI has a "proving the obvious" problem, and what we can do about it | Computer-Assisted Qualitative Data Analysis](https://blogs.surrey.ac.uk/caqdas/2025/05/27/why-ai-has-a-proving-the-obvious-problem-and-what-we-can-do-about-it/)
-
-This presentation by Prof. Erin Owens from the Sam Houston State University shows two free qualitative options: Taguette and QualCoder. The QualCoder version shown is the older 3.5 version but still worth viewing.
-
-<iframe width="500" height="281" src="https://www.youtube.com/embed/ZggbnBWExtE" title="Free Tools for Qualitative Data Analysis" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Ressources en français
 
