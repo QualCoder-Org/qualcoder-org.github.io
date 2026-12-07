@@ -36,8 +36,6 @@ Thanks to Justin for making this video.
 
 ### QualCoder 3.8.2 PDF
 
-Thank you to Marcelo López, National University of Jujuy, and his team for producing this written resource.
-
 [INSTRUCTIVO_QUALCODER-3.8.2.pdf](https://github.com/user-attachments/files/31394127/INSTRUCTIVO_QUALCODER-3.8.2.pdf)
 
 López, M. L., Huaranca, D. A., García Ramírez, C. E., Ricaldi, D. S., Salce, F. M. B. (2026). Introducción al uso del software de
@@ -77,6 +75,8 @@ https://www.thriver.one/free-qualitative-coding
 
 ## Resources in Farsi
 There is a discussion of QualCoder in Persian here (2025 - 1403 Persian Calendar): در اینجا بحث QualCoder به زبان فارسی وجود دارد:
+ [QualCoder - 2025](https://yabesh.ir/4444873/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%DA%A9%D9%88%D8%A7%D9%84-%DA%A9%D8%AF%D8%B1qualcoder)
+
 
 # Comparison with other software
 
@@ -84,6 +84,5 @@ There is a discussion of QualCoder in Persian here (2025 - 1403 Persian Calendar
 
 [Software CAQDAS y su Integración con Inteligencia Artificial](https://softcualitativo.com/2025/02/28/cuadro-comparativo-de-caqdas-implementacion-de-ia-modelos-utilizados-y-funciones-inteligentes/)
 
- https://yabesh.ir/4444873/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%DA%A9%D9%88%D8%A7%D9%84-%DA%A9%D8%AF%D8%B1qualcoder
 
 
