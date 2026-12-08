@@ -2,6 +2,8 @@
 
 ## QualCoder 4.0
 
+[QualCoder in 10 Minutes - AcademyGenZ](https://www.youtube.com/watch?v=xoJUOORMOHg)
+
 [QualCoder 4.0 part 1 - Research Bay](https://www.youtube.com/watch?v=VMDn7tyA9Jo)
 
 [QualCoder 4.0 part 2 - Research Bay](https://www.youtube.com/watch?v=39v-ndEHRaM)
