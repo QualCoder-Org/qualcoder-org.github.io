@@ -2,6 +2,8 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+561 **Kiến tạo xã hội về đô thị thông minh: Tiếp cận từ xã hội học truyền thông (Social construction of smart cities: A communication sociology approach)** TS. PHẠM TRẦN THĂNG LONG, NGUYỄN THỊ HẢI ANH. MỘT SỐ VẤN ĐỀ LÝ LUẬN CHÍNH TRỊ VÀ TRUYỀN THÔNG TRONG THỰC TIỄN NGHIÊN CỨU VÀ ĐÀO TẠO Issue 3 2026.
+
 560 **NUDGES E TEORIA DA PERSPECTIVA EM APOSTAS ONLINE: O CASO DA ARQUITETURA DE ESCOLHA DA BET365 SOB A LENTE DA ECONOMIA COMPORTAMENTAL.** Marcelo Guardia, Roberta Muramatsu. Jornada de Iniciação Científica e Mostra de Iniciação Tecnológica, Vol 11 No 1 2026. <https://eventoscopq.mackenzie.br/jornada/en/article/view/3393>
 
 559 **COGNITIVE-PRAGMATIC FEATURES OF TERM REPRESENTATION IN PODCASTS: A STUDY OF NEUROTECHNOLOGY.** (2026). Annali D’Italia, 1(85), 123-127. <https://doi.org/10.5281/zenodo.24498141>
