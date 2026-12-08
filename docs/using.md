@@ -2,6 +2,8 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+564 **JUDGMENT UNDER DELEGATION: GENERATIVE AI AND CREATIVE WORK IN ADVERTISING.** MUSTAFA OKAY Thesis 2026 MIDDLE EAST TECHNICAL UNIVERSITY
+
 563 Dey C (2026;), **Generative AI adoption and agile management systems: insights from HR managers.** Management Research: The Journal of the Iberoamerican Academy of Management, Vol. ahead-of-print No. ahead-of-print. <https://doi.org/10.1108/MRJIAM-01-2026-1905>
 
 562 **Leapfrogging cancer diagnostics with AI: a mixed-methods assessment of implementation determinants in low- and middle-income countries.** Schoenpflug et al. medRxiv preprint 2026 <https://doi.org/10.64898/2026.10.19.26365881>
