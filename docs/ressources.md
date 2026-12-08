@@ -6,7 +6,7 @@ Videos and other resources in various languages.
 
 ### QualCoder 4.0
 
-This video is auto-dubbed in English and does quickly cover a lot of features in 10 minutes. <iframe width="560" height="315" src="https://www.youtube.com/embed/xoJUOORMOHg?si=YIdNdVAPUMZwYrfc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
+This video is auto-dubbed in English and covers a lot of features in 10 minutes. <iframe width="560" height="315" src="https://www.youtube.com/embed/xoJUOORMOHg?si=YIdNdVAPUMZwYrfc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/VMDn7tyA9Jo?si=d-ExlhrWnhY62R0K" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
