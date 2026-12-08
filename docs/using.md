@@ -2,6 +2,8 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+559 **COGNITIVE-PRAGMATIC FEATURES OF TERM REPRESENTATION IN PODCASTS: A STUDY OF NEUROTECHNOLOGY.** (2026). Annali D’Italia, 1(85), 123-127. <https://doi.org/10.5281/zenodo.24498141>
+
 558 **Alfabetización Digital Crítica y Cultura de Paz: Reconfiguración de la Praxis Docente - Una Revisión Sistemática de la Literatura.** Cristian Alejandro Cardona-Montoya, Daniel David Hernández Babativa. Thesis 2026 Universidad Santo Tomás. <https://repository.usta.edu.co/server/api/core/bitstreams/b11fa6e3-45b7-4664-80cf-94c212f9a362/content>
 
 557 **Assessing Soil Health on Farms: A Review of Relevant Indicators and Practical Measurement Methods.** Beydoun, Hala Thesis Chapter 2026 Swiss Federal Institute of Technology Zurich. <https://doi.org/https://doi.org/10.3929/ethz-c-000802102>
