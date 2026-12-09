@@ -2,6 +2,8 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+565 Kirill Kronhardt, Erik Böttcher, Max Pascher, and Jens Gerken. 2026. **Under Pressure: How Autonomy and Competence Shape AI Adoption in Citizen Broadcasting.** In Proceedings of Mensch und Computer 2026 (MuC '26). Association for Computing Machinery, New York, NY, USA, 520–524. <https://doi.org/10.1145/3820253.3831384>
+
 564 **JUDGMENT UNDER DELEGATION: GENERATIVE AI AND CREATIVE WORK IN ADVERTISING.** MUSTAFA OKAY Thesis 2026 MIDDLE EAST TECHNICAL UNIVERSITY
 
 563 Dey C (2026;), **Generative AI adoption and agile management systems: insights from HR managers.** Management Research: The Journal of the Iberoamerican Academy of Management, Vol. ahead-of-print No. ahead-of-print. <https://doi.org/10.1108/MRJIAM-01-2026-1905>
