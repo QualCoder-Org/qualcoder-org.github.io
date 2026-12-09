@@ -2,6 +2,8 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+569 Velarde Orozco, M. T., & de Benito Crosetti, B. L. (2026). **VLEPIC: Interaction Design for Secondary English in a Gamified and Personalised Virtual Learning Environment.** Digital, 6(3). <http://dx.doi.org/10.3390/digital6030056>
+
 568 Kosseifi, J., Mansour, C., & Farhat, H. (2026). **Digital technology and its impact: investigating CSR in Lebanon.** International Journal of Corporate Social Responsibility, 11(1). <http://dx.doi.org/10.1186/s40991-026-00155-4>
 
 567 Clara Y. Xi and Lora Oehlberg. 2026. **Rules for Robots: Co-Designing Privacy-Conscious Social Robots with Older Adults.** In Proceedings of the 52nd Graphics Interface Conference (GI '26). Association for Computing Machinery, New York, NY, USA, Article 46, 1–16. <https://doi.org/10.1145/3831423.3831465>
