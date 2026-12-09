@@ -2,6 +2,8 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+571 Ozdemir, P. A. (2025).** Transition to Adulthood and Established Adulthood: A Qualitative Study on Psychological and Social Changes/ Yetiskinlige Gecis ve Yerlesik Yetiskinlik: Psikolojik ve Sosyal Degisimler Uzerine Nitel Bir Arastirma.** Current Perspectives in Social Sciences, 29(3), 522+. <http://dx.doi.org/10.53487/atasobed.1624646>
+
 570 Oruc, A., Bauk, S., & Zhou, J. (2026). **A National Maritime Cyber Security Operations Center (M-SOC) Concept.** Journal of Marine Science and Engineering, 14(1). <http://dx.doi.org/10.3390/jmse14010017>
 
 569 Velarde Orozco, M. T., & de Benito Crosetti, B. L. (2026). **VLEPIC: Interaction Design for Secondary English in a Gamified and Personalised Virtual Learning Environment.** Digital, 6(3). <http://dx.doi.org/10.3390/digital6030056>
