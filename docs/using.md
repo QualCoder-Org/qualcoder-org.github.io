@@ -2,6 +2,8 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+568 Kosseifi, J., Mansour, C., & Farhat, H. (2026). **Digital technology and its impact: investigating CSR in Lebanon.** International Journal of Corporate Social Responsibility, 11(1). <http://dx.doi.org/10.1186/s40991-026-00155-4>
+
 567 Clara Y. Xi and Lora Oehlberg. 2026. **Rules for Robots: Co-Designing Privacy-Conscious Social Robots with Older Adults.** In Proceedings of the 52nd Graphics Interface Conference (GI '26). Association for Computing Machinery, New York, NY, USA, Article 46, 1–16. <https://doi.org/10.1145/3831423.3831465>
 
 566 Zeynep Masalaci, Sujay Shalawadi, and Eleftherios Papachristos. 2025. **From ChatGPT to Custom GPTs: Scaffolding Conceptual Learning in Adult Education.** In Proceedings of the 24th International Conference on Mobile and Ubiquitous Multimedia (MUM '25). Association for Computing Machinery, New York, NY, USA, 390–401. <https://doi.org/10.1145/3771882.3771907>
