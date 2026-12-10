@@ -96,7 +96,7 @@ You can view the list of translation coordinators on [this page](about).
     ---
 
     *Community maintained (WIP)*
-    Translator coordinator: Alberto Antonio Rebonatto Neto
+    Translator coordinator: [Alberto Antonio Rebonatto Neto](https://github.com/BetoNetu)
 
     [:octicons-arrow-right-24: Download language file](https://github.com/ccbogel/QualCoder/raw/refs/heads/master/other_languages/pt.zip)
 
@@ -129,7 +129,7 @@ You can view the list of translation coordinators on [this page](about).
     ---
 
     *Community maintained*
-
+     Translator coordinator: [@fangconquerord](https://github.com/fangconquerord)
     [:octicons-arrow-right-24: Download language file](https://github.com/ccbogel/QualCoder/raw/refs/heads/master/other_languages/zh.zip)
 
 -   **日本語 (ja)**
@@ -137,6 +137,7 @@ You can view the list of translation coordinators on [this page](about).
     ---
 
     *Community maintained*
+    Translator coordinator: [@takahiroNS](https://github.com/takahiroNS)
 
     [:octicons-arrow-right-24: Download language file](https://github.com/ccbogel/QualCoder/raw/refs/heads/master/other_languages/ja.zip)
 
