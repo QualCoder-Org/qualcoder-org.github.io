@@ -2,6 +2,7 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+572 Lanting H, Bassols I Gardella N (2026;), **Sense of place, local ambassadors and place narratives: a resident-guides’ study in a Dutch national landscape.** Journal of Place Management and Development, Vol. ahead-of-print No. ahead-of-print. https://doi.org/10.1108/JPMD-02-2026-0040
 571 Ozdemir, P. A. (2025).** Transition to Adulthood and Established Adulthood: A Qualitative Study on Psychological and Social Changes/ Yetiskinlige Gecis ve Yerlesik Yetiskinlik: Psikolojik ve Sosyal Degisimler Uzerine Nitel Bir Arastirma.** Current Perspectives in Social Sciences, 29(3), 522+. <http://dx.doi.org/10.53487/atasobed.1624646>
 
 570 Oruc, A., Bauk, S., & Zhou, J. (2026). **A National Maritime Cyber Security Operations Center (M-SOC) Concept.** Journal of Marine Science and Engineering, 14(1). <http://dx.doi.org/10.3390/jmse14010017>
