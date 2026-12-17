@@ -2,6 +2,8 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+574 Sebastian Ehmann, Brian Lord, Erica N Lord, Henry B Brookman, Joaquin A Roces, Tucker Peck, Shinzen Young, Matthew D Sacchet, John J B Allen, Joseph L Sanguinetti. **Transcranial focused ultrasound as a potential support for meditative development: a mixed-methods feasibility pilot study in experienced meditators during a 10-day retreat** Neuroscience of Consciousness, Volume 2026, Issue 1, 2026, niag085, <https://doi.org/10.1093/nc/niag085>
+
 573 Hemelberg Sarmiento, J.  (2026).  **Exploring  kindergarten students' understanding of the value of respect through the little prince.** Universidad Pedagógica y Tecnológica de Colombia.  Disponible en: https://repositorio.uptc.edu.co/handle/001/24091
 
 572 Lanting H, Bassols I Gardella N (2026;), **Sense of place, local ambassadors and place narratives: a resident-guides’ study in a Dutch national landscape.** Journal of Place Management and Development, Vol. ahead-of-print No. ahead-of-print. https://doi.org/10.1108/JPMD-02-2026-0040
