@@ -1,6 +1,14 @@
 <!-- blog-index:generated:start -->
 # Blog
 
+- **20 December 2026** [Some more videos](posts/2026-12-20-some-more-videos/)
+- **02 November 2026** [More about the 4.0 release](posts/2026-11-02-more-about-the-4-0-release/)
+- **17 October 2026** [OSS Directory](posts/2026-10-17-oss-directory/)
+- **10 October 2026** [Downloads after 1 week](posts/2026-10-10-downloads-after-1-week/)
+- **03 October 2026** [QualCoder : une mise à jour majeure pour l'analyse qualitative](posts/2026-10-03_qualcoder4-0-fr/)
+- **03 October 2026** [QualCoder: A Major Update for Qualitative Analysis](posts/2026-10-03_qualcoder4-0/)
+- **04 September 2026** [QualCoder-4.0-Beta release](posts/2026-09-04/)
+- **25 August 2026** [QualCoder 3.8.2 Manual in Spanish](posts/2026-08-25/)
 - **12 August 2026** [Compatibility with screen readers](posts/2026-08-12/)
 - **06 July 2026** [Further changes for the next 4.0 version](posts/2026-07-06/)
 - **19 June 2026** [Updates coming to the 4.0 version](posts/2026-06-19/)
