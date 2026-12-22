@@ -12,8 +12,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -22,6 +20,8 @@ concurrency:
 jobs:
   check-anchors:
     if: github.event_name == 'push' || github.event_name == 'pull_request'
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -35,6 +35,10 @@ jobs:
 
   deploy:
     if: github.event_name == 'push' || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -43,6 +47,10 @@ jobs:
       - uses: actions/configure-pages@v5
 
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+          persist-credentials: true
 
       - uses: actions/setup-python@v5
         with:
@@ -56,6 +64,33 @@ jobs:
 
       - name: Generate blog index
         run: python scripts/generate_blog.py
+
+      - name: Commit WordPress mirror
+        env:
+          TARGET_BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -- docs/blog/posts docs/blog/index.md docs/blog/atom.xml
+
+          if [ -d docs/images/blog ]; then
+            git add -- docs/images/blog
+          fi
+
+          if git diff --cached --quiet; then
+            echo "No WordPress changes to commit."
+            exit 0
+          fi
+
+          echo "Changes to commit:"
+          git status --short
+
+          git commit -m "Mirror WordPress blog posts"
+
+          git fetch origin "+refs/heads/${TARGET_BRANCH}:refs/remotes/origin/${TARGET_BRANCH}"
+          git rebase "origin/${TARGET_BRANCH}"
+          git push origin "HEAD:${TARGET_BRANCH}"
 
       - name: Generate print section
         run: python scripts/export_docs.py
