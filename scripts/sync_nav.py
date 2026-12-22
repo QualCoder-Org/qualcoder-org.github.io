@@ -7,11 +7,13 @@ zensical.toml for all languages, and creates empty .md placeholder
 files in other languages for any new pages.
 
 Usage:
-    python scripts/sync_nav.py
+    python scripts/sync_nav.py           # Sync and write changes
+    python scripts/sync_nav.py --check   # Exit 1 if out of sync (CI)
 """
 
 from __future__ import annotations
 
+import argparse
 import re
 import sys
 import tomllib
@@ -33,11 +35,7 @@ def load_config() -> dict:
 # --- Logic -------------------------------------------------------------------
 
 def scan_source_files(exclude: set[str]) -> dict[str, list[str]]:
-    """Group .md files in docs/doc/en/ by numeric prefix.
-
-    Returns:
-        Dict mapping prefix to filenames, e.g. {"2": ["2.1.-Installation.md", ...]}
-    """
+    """Group .md files in docs/doc/en/ by numeric prefix."""
     groups: dict[str, list[str]] = {}
     for f in sorted((DOCS_DIR / SOURCE_LANG).glob("*.md")):
         if f.name in exclude or f.name == "index.md":
@@ -89,14 +87,39 @@ def build_nav(config: dict, groups: dict[str, list[str]]) -> str:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="Exit 1 if nav is out of sync, without modifying files",
+    )
+    args = parser.parse_args()
+
     config = load_config()
     full_langs = config["full_languages"]
     exclude = set(config.get("exclude", []))
 
     groups = scan_source_files(exclude)
+
+    if args.check:
+        # CI mode: compare generated nav with existing, exit 1 if different
+        content = TOML_FILE.read_text(encoding="utf-8")
+        new_nav = build_nav(config, groups)
+        pattern = re.compile(r"nav = \[.*?\n\]", re.DOTALL)
+        match = pattern.search(content)
+        if not match:
+            sys.exit("ERROR: nav block not found in zensical.toml")
+
+        if match.group(0) != new_nav:
+            print("ERROR: nav block is out of sync.")
+            print("Run 'python scripts/sync_nav.py' locally and commit the result.")
+            sys.exit(1)
+        print("✓ Nav is in sync")
+        return
+
+    # Normal mode: create missing files and update TOML
     all_files = [f for files in groups.values() for f in files] + ["index.md"]
 
-    # 1. Create empty placeholder files in other languages
     for lang in full_langs:
         if lang == SOURCE_LANG:
             continue
@@ -106,7 +129,6 @@ def main() -> None:
                 target.write_text("", encoding="utf-8")
                 print(f"  + Created: {target}")
 
-    # 2. Regenerate the nav block in zensical.toml
     content = TOML_FILE.read_text(encoding="utf-8")
     new_nav = build_nav(config, groups)
     pattern = re.compile(r"nav = \[.*?\n\]", re.DOTALL)
