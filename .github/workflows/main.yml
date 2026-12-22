@@ -1,44 +1,71 @@
 name: Documentation
+
 on:
   push:
     branches:
       - master
       - main
   pull_request:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   check-anchors:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+
       - uses: actions/setup-python@v5
         with:
           python-version: 3.x
+
       - name: Check translated heading anchors
         run: python scripts/check_anchors.py
+
   deploy:
-    if: github.event_name == 'push'
+    if: github.event_name == 'push' || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/configure-pages@v5
+
       - uses: actions/checkout@v5
+
       - uses: actions/setup-python@v5
         with:
           python-version: 3.x
+
+      - name: Install Python dependencies
+        run: python -m pip install zensical==0.1.7 beautifulsoup4==4.15.0 markdownify==1.2.4
+
+      - name: Sync recent WordPress posts
+        run: python scripts/sync_wordpress.py --after 2026-10-05T00:00:00Z
+
       - name: Generate blog index
-        run: python scripts/generate_blog.py     
+        run: python scripts/generate_blog.py
+
       - name: Generate print section
-        run: python scripts/export_docs.py 
-      - run: pip install zensical
-      - run: zensical build --clean 
+        run: python scripts/export_docs.py
+
+      - name: Build site
+        run: zensical build --clean
+
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+
       - uses: actions/deploy-pages@v4
         id: deployment
