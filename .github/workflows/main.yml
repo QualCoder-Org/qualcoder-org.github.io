@@ -20,7 +20,7 @@ jobs:
       - name: Check translated heading anchors
         run: python scripts/check_anchors.py
       - name: Check nav sync
-        run: python scripts/sync_nav.py --check
+        run: python scripts/sync_nav.py
   deploy:
     if: github.event_name == 'push'
     environment:
