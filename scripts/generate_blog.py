@@ -12,6 +12,7 @@ No external dependencies: front-matter and XML are produced manually.
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from datetime import date, datetime, timezone
 from html import escape
@@ -48,8 +49,17 @@ def parse_front_matter(text: str) -> tuple[dict, str]:
         line = lines[i]
         if ":" in line:
             key, _, value = line.partition(":")
-            meta[key.strip()] = value.strip().strip('"').strip("'")
-        i += 1
+            value = value.strip()
+
+            if value.startswith('"'):
+                try:
+                    value = json.loads(value)
+                except json.JSONDecodeError:
+                    value = value.strip('"')
+            else:
+                value = value.strip("'")
+
+            meta[key.strip()] = value        i += 1
     body = "\n".join(lines[i + 1 :]).lstrip("\n") if i < len(lines) else ""
     return meta, body
 
