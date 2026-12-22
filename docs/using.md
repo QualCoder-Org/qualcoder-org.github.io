@@ -2,6 +2,8 @@
 
 These are records that I have found on the internet, or that authors have informed me about. Studies, reports, abstracts, conference proceeding, datasets are listed from newest to oldest :
 
+576 Bobby Thomas Cameron, **What Are We Preparing Students For? Policy Job Advertisements, Curriculum Reflection, and Public Administration Education.** International Review of Public Policy [Online], 8.4 | 2026, <https://journals.openedition.org/irpp/7110>
+
 575 M. Kloos, S. Wiefling and L. Lo Iacono, **Does My Code Leak Secrets? Developers View on Security Testing Tool Reports in Timing Side-Channel Analysis.** 2026 Conference on Sociotechnical Cybersecurity and Privacy (SCP), Esch-sur-Alzette, Luxembourg, 2026, pp. 129-143, doi: 10.23919/SCPCPS00106.2026.00022. 
 
 574 Sebastian Ehmann, Brian Lord, Erica N Lord, Henry B Brookman, Joaquin A Roces, Tucker Peck, Shinzen Young, Matthew D Sacchet, John J B Allen, Joseph L Sanguinetti. **Transcranial focused ultrasound as a potential support for meditative development: a mixed-methods feasibility pilot study in experienced meditators during a 10-day retreat** Neuroscience of Consciousness, Volume 2026, Issue 1, 2026, niag085, <https://doi.org/10.1093/nc/niag085>
