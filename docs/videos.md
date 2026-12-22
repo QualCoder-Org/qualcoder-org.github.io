@@ -2,6 +2,10 @@
 
 ## QualCoder 4.0
 
+[QualCoder 4.0 Short videos playlist - English](https://www.youtube.com/playlist?list=PLafQzspT8MP4)
+
+[QualCoder 4.0 Walkthrough of features](https://www.youtube.com/watch?v=FM0W614L7n0)
+
 [QualCoder in 10 Minutes - AcademyGenZ](https://www.youtube.com/watch?v=xoJUOORMOHg)
 
 [QualCoder 4.0 part 1 - Research Bay](https://www.youtube.com/watch?v=VMDn7tyA9Jo)
