@@ -1,0 +1,83 @@
+# Navigation sync configuration — read by scripts/sync_nav.py
+# Edit this file to manage languages, section titles, and exclusions.
+
+# Languages with full documentation (same file structure as en/)
+full_languages = ["en", "fr", "es", "de", "pt", "ja"]
+
+# Files excluded from nav (legacy, redirects, unlisted)
+exclude = [
+    "1.-Overview.md",
+    "5.3.-legacy-reports-landing.md",
+    "7.1.-About-The-Developers.md",
+    "7.2.-QualCoder-Video-Tutorials.md",
+]
+
+# Languages with only a landing page: code = title
+[minimal]
+eo = "Superrigardo"
+eu = "Ikuspegi orokorra"
+it = "Panoramica"
+ht = "Apèsi"
+oc = "Vista d’ensemble"
+ro = "Prezentare generală"
+sv = "Översikt"
+fa = "نمای کلی"
+zh = "概览"
+
+# Section titles per language.
+# "index" = landing page title. Numeric keys = file prefix
+# (e.g. "2" applies to 2.1.-Installation.md, 2.2.-Settings.md, etc.)
+
+[en]
+index = "Overview"
+2 = "Setup"
+3 = "Managing Data"
+4 = "Coding"
+5 = "Analyzing the Results"
+6 = "Advanced Options"
+7 = "Other Information"
+
+[fr]
+index = "Présentation"
+2 = "Démarrer"
+3 = "Gérer les données"
+4 = "Coder"
+5 = "Analyser"
+6 = "Options avancées"
+7 = "Informations complémentaires"
+
+[es]
+index = "Visión general"
+2 = "Configuración"
+3 = "Gestión de datos"
+4 = "Codificación"
+5 = "Análisis de resultados"
+6 = "Opciones avanzadas"
+7 = "Otra información"
+
+[de]
+index = "Übersicht"
+2 = "Einrichtung"
+3 = "Datenverwaltung"
+4 = "Codierung"
+5 = "Analyse der Ergebnisse"
+6 = "Erweiterte Optionen"
+7 = "Weitere Informationen"
+
+[pt]
+index = "Visão geral"
+2 = "Configuração"
+3 = "Gerenciamento de dados"
+4 = "Codificação"
+5 = "Analisando os resultados"
+6 = "Opções avançadas"
+7 = "Outras informações"
+
+[ja]
+index = "Overview"
+2 = "Setup"
+3 = "Managing Data"
+4 = "Coding"
+5 = "Analyzing the Results"
+6 = "Advanced Options"
+7 = "Other Information"
