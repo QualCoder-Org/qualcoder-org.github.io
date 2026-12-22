@@ -4,7 +4,23 @@
   <id>https://qualcoder.org/blog/</id>
   <link href="https://qualcoder.org/blog/" />
   <link href="https://qualcoder.org/blog/atom.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
+  <entry>
+    <title>QoolCody tutorials</title>
+    <id>https://qualcoder.org/blog/posts/2026-12-23-qoolcody-tutorials/</id>
+    <link href="https://qualcoder.org/blog/posts/2026-12-23-qoolcody-tutorials/" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <published>2026-12-23T00:00:00Z</published>
+    <author>
+      <name>ccbogel</name>
+    </author>
+    <summary type="html">Here is a playlist of short videos with QoolCody showing different areas of QualCoder:</summary>
+    <content type="html">Here is a playlist of short videos with QoolCody showing different areas of QualCoder:
+
+&lt;https://www.youtube.com/playlist?list=PLafQzspT8MP4&gt;
+
+Thanks to SoftCualitativo</content>
+  </entry>
   <entry>
     <title>Some more videos</title>
     <id>https://qualcoder.org/blog/posts/2026-12-20-some-more-videos/</id>
@@ -815,19 +831,6 @@ with regards Colin</content>
     <content type="html">Thanks to Van Tran for creating this video, showing installing and runningQualCoder:
 
 https://guides.temple.edu/qda/qualcoder#s-lg-box-31045151</content>
-    <category term="Misc" />
-  </entry>
-  <entry>
-    <title>QualCoder 3.8: Stoppwortliste zur Wortwolke hinzufügen</title>
-    <id>https://qualcoder.org/blog/posts/2026-01-22-stoppwortliste/</id>
-    <link href="https://qualcoder.org/blog/posts/2026-01-22-stoppwortliste/" />
-    <updated>2026-01-22T00:00:00Z</updated>
-    <published>2026-01-22T00:00:00Z</published>
-    <author>
-      <name>ccbogel</name>
-    </author>
-    <summary type="html">&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/gCfNOYcBYTk?si=PGmNmMQmQ8NFzESG&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot;…</summary>
-    <content type="html">&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/gCfNOYcBYTk?si=PGmNmMQmQ8NFzESG&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;</content>
     <category term="Misc" />
   </entry>
 </feed>
