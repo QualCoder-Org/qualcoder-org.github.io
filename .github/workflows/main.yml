@@ -31,8 +31,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: 3.x
-      - name: Sync nav from docs/doc/en/
-        run: python scripts/sync_nav.py
       - name: Generate blog index
         run: python scripts/generate_blog.py     
       - name: Generate print section
