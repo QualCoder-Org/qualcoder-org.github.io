@@ -259,7 +259,7 @@ nav = [
 			"doc/pt/7.6.-How-to-contribute.md"
 		]}
 	]},
-	{"jp" = [
+	{"ja" = [
 		{"Overview" = "doc/ja/index.md"},
 		# "doc/ja/1.-Overview.md",
 		{"Setup" = [
