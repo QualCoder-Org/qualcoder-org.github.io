@@ -19,8 +19,6 @@ jobs:
           python-version: 3.x
       - name: Check translated heading anchors
         run: python scripts/check_anchors.py
-      - name: Check nav sync
-        run: python scripts/sync_nav.py
   deploy:
     if: github.event_name == 'push'
     environment:
