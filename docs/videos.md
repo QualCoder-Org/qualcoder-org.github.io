@@ -2,9 +2,9 @@
 
 ## QualCoder 4.0
 
-[QualCoder 4.0 Short videos playlist - English](https://www.youtube.com/playlist?list=PLafQzspT8MP4)
+[QualCoder 4.0 Short videos playlist - English - SoftCualitativo](https://www.youtube.com/playlist?list=PLafQzspT8MP4)
 
-[QualCoder 4.0 Walkthrough of features](https://www.youtube.com/watch?v=FM0W614L7n0)
+[QualCoder 4.0 Walkthrough of features - Colin Curtain](https://www.youtube.com/watch?v=FM0W614L7n0)
 
 [QualCoder in 10 Minutes - AcademyGenZ](https://www.youtube.com/watch?v=xoJUOORMOHg)
 
