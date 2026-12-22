@@ -43,10 +43,13 @@ def parse_front_matter(text: str) -> tuple[dict, str]:
     lines = text.splitlines()
     if not lines or lines[0].strip() != "---":
         return {}, text
+
     meta: dict[str, str] = {}
     i = 1
+
     while i < len(lines) and lines[i].strip() != "---":
         line = lines[i]
+
         if ":" in line:
             key, _, value = line.partition(":")
             value = value.strip()
@@ -59,10 +62,16 @@ def parse_front_matter(text: str) -> tuple[dict, str]:
             else:
                 value = value.strip("'")
 
-            meta[key.strip()] = value        i += 1
-    body = "\n".join(lines[i + 1 :]).lstrip("\n") if i < len(lines) else ""
-    return meta, body
+            meta[key.strip()] = value
 
+        i += 1
+
+    body = (
+        "\n".join(lines[i + 1 :]).lstrip("\n")
+        if i < len(lines)
+        else ""
+    )
+    return meta, body
 
 def parse_date(value: str) -> date:
     """Convert 'YYYY-MM-DD' Into date."""
