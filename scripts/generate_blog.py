@@ -167,7 +167,7 @@ def write_index(content: str) -> None:
         text = INDEX_FILE.read_text(encoding="utf-8")
         if START_MARKER in text and END_MARKER in text:
             pre = text.split(START_MARKER)[0]
-            post = text.split(END_MARKER, 1)[1]
+            post = text.split(END_MARKER, 1)[1].lstrip("\r\n")
             INDEX_FILE.write_text(pre + generated_block + post, encoding="utf-8")
             return
     INDEX_FILE.parent.mkdir(parents=True, exist_ok=True)
