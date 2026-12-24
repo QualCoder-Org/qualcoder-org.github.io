@@ -28,7 +28,7 @@ You can view the list of translation coordinators on [this page](about).
 
     *Officially maintained. The language available by default in the software.*
 
-    Translation coordinator: Justin
+    Translation coordinator: [Justin](https://github.com/qwertygc)
 
     [Mailing list for French speakers](https://framagroupes.org/sympa/info/qualcoder-fr)
 
@@ -38,7 +38,7 @@ You can view the list of translation coordinators on [this page](about).
 
     *Officially maintained. The language available by default in the software.*
 
-    Translation coordinator: Lorenzo
+    Translation coordinator: [Lorenzo](https://github.com/Salomon-Mazatlan/)
 
     [Facebook group for Spanish speakers](https://www.facebook.com/groups/qualcoder)
 
@@ -47,9 +47,34 @@ You can view the list of translation coordinators on [this page](about).
     ---
 
     *Officially maintained. The language available by default in the software.*
-    Translation coordinator: Kaï
+    Translation coordinator: [Kaï](https://github.com/kaixxx/)
 
 
+-   **Português (pt)**
+
+    ---
+
+    *Officially maintained. The language available by default in the software*
+    Translator coordinator: [Alberto Antonio Rebonatto Neto](https://github.com/BetoNetu)
+    
+-   **中文 (zh)**
+
+    ---
+
+    *Officially maintained. The language available by default in the software*
+     Translator coordinator: [@fangconquerord](https://github.com/fangconquerord)
+
+    
+-   **日本語 (ja)**
+
+    ---
+
+    *Officially maintained. The language available by default in the software*
+
+    Translator coordinator: [@takahiroNS](https://github.com/takahiroNS)
+
+    
+    
 -   **Esperanto (eo)**
 
     ---
@@ -91,16 +116,7 @@ You can view the list of translation coordinators on [this page](about).
 
     [:octicons-arrow-right-24: Download language file](https://github.com/ccbogel/QualCoder/raw/refs/heads/master/other_languages/oc.zip)
 
--   **Português (pt)**
 
-    ---
-
-    *Community maintained (WIP)*
-
-    
-    Translator coordinator: [Alberto Antonio Rebonatto Neto](https://github.com/BetoNetu)
-
-    [:octicons-arrow-right-24: Download language file](https://github.com/ccbogel/QualCoder/raw/refs/heads/master/other_languages/pt.zip)
 
 -   **Română (ro)**
 
@@ -125,26 +141,5 @@ You can view the list of translation coordinators on [this page](about).
     *Community maintained*
 
     [:octicons-arrow-right-24: Download language file](https://github.com/ccbogel/QualCoder/raw/refs/heads/master/other_languages/fa.zip)
-
--   **中文 (zh)**
-
-    ---
-
-    *Community maintained*
-
-    
-     Translator coordinator: [@fangconquerord](https://github.com/fangconquerord)
-    [:octicons-arrow-right-24: Download language file](https://github.com/ccbogel/QualCoder/raw/refs/heads/master/other_languages/zh.zip)
-
--   **日本語 (ja)**
-
-    ---
-
-    *Community maintained*
-
-    
-    Translator coordinator: [@takahiroNS](https://github.com/takahiroNS)
-
-    [:octicons-arrow-right-24: Download language file](https://github.com/ccbogel/QualCoder/raw/refs/heads/master/other_languages/ja.zip)
 
 </div>
