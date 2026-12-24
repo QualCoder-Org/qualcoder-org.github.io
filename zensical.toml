@@ -395,6 +395,7 @@ alternate = [
   { name = "Deutsch", link = "/doc/de/", lang = "de" },
   { name = "Português", link = "/doc/pt/", lang = "pt" },
   { name = "日本語", link = "/doc/ja/", lang = "ja" },
+  { name = "中文", link = "/doc/zh/", lang = "zh" },
   { name = "Esperanto", link = "/doc/eo/", lang = "eo" },
   { name = "Euskara", link = "/doc/eu/", lang = "eu" },
   { name = "Italiano", link = "/doc/it/", lang = "it" },
@@ -403,5 +404,4 @@ alternate = [
   { name = "Română", link = "/doc/ro/", lang = "ro" },
   { name = "Svenska", link = "/doc/sv/", lang = "sv" },
   { name = "فارسی", link = "/doc/fa/", lang = "fa" },
-  { name = "中文", link = "/doc/zh/", lang = "zh" }
 ]
