@@ -56,7 +56,7 @@ You can view the list of translation coordinators on [this page](about).
 
     *Officially maintained. The language available by default in the software*
     Translator coordinator: [Alberto Antonio Rebonatto Neto](https://github.com/BetoNetu)
-    
+
 -   **中文 (zh)**
 
     ---
@@ -64,7 +64,7 @@ You can view the list of translation coordinators on [this page](about).
     *Officially maintained. The language available by default in the software*
      Translator coordinator: [@fangconquerord](https://github.com/fangconquerord)
 
-    
+
 -   **日本語 (ja)**
 
     ---
@@ -73,8 +73,8 @@ You can view the list of translation coordinators on [this page](about).
 
     Translator coordinator: [@takahiroNS](https://github.com/takahiroNS)
 
-    
-    
+
+
 -   **Esperanto (eo)**
 
     ---

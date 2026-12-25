@@ -6,7 +6,7 @@ Videos and other resources in various languages.
 
 ### QualCoder 4.0
 
-This video is auto-dubbed in English and covers a lot of features in 10 minutes. <iframe width="560" height="315" src="https://www.youtube.com/embed/xoJUOORMOHg?si=YIdNdVAPUMZwYrfc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
+This video is auto-dubbed in English and covers a lot of features in 10 minutes. <iframe width="560" height="315" src="https://www.youtube.com/embed/xoJUOORMOHg?si=YIdNdVAPUMZwYrfc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/VMDn7tyA9Jo?si=d-ExlhrWnhY62R0K" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -80,11 +80,8 @@ There is a discussion of QualCoder in Persian here (2025 - 1403 Persian Calendar
  [QualCoder - 2025](https://yabesh.ir/4444873/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D9%86%D8%B1%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%D8%B1-%DA%A9%D9%88%D8%A7%D9%84-%DA%A9%D8%AF%D8%B1qualcoder)
 
 
-# Comparison with other software
+## Comparison with other software
 
 [Comparison with other software - YouTube](https://www.youtube.com/embed/Cqwu3mjJJHg)
 
 [Software CAQDAS y su Integración con Inteligencia Artificial](https://softcualitativo.com/2025/02/28/cuadro-comparativo-de-caqdas-implementacion-de-ia-modelos-utilizados-y-funciones-inteligentes/)
-
-
-

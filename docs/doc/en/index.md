@@ -55,4 +55,4 @@ QualCoder is licensed under the LGPL v3 licence.
 
 ## Other notes
 
-There are some other similarly named apps out there. We do not ask for any payments nor log ins to the software that we provide. We do not endorse downloads from anywhere apart from [https://github.com/ccbogel/QualCoder](https://github.com/ccbogel/QualCoder) or [https://codeberg.org/qualcoder](https://codeberg.org/qualcoder). Other sources may create manuals or videos about the QualCoder software, note that these are not endorsed by the team, as they may not be current or completely accurate, but may be useful to your qualitative coding practices. 
+There are some other similarly named apps out there. We do not ask for any payments nor log ins to the software that we provide. We do not endorse downloads from anywhere apart from [https://github.com/ccbogel/QualCoder](https://github.com/ccbogel/QualCoder) or [https://codeberg.org/qualcoder](https://codeberg.org/qualcoder). Other sources may create manuals or videos about the QualCoder software, note that these are not endorsed by the team, as they may not be current or completely accurate, but may be useful to your qualitative coding practices.
