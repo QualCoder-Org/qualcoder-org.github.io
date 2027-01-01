@@ -405,3 +405,8 @@ alternate = [
   { name = "Svenska", link = "/doc/sv/", lang = "sv" },
   { name = "فارسی", link = "/doc/fa/", lang = "fa" },
 ]
+
+[project.markdown_extensions]
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
